@@ -13,6 +13,17 @@
 You are the white dot. Each circle around it is one function, and the farther out it is, the
 farther away the things it listens to.
 
+## Tap the white dot
+
+It reads all eight functions at once, from the ground to orbit, and turns them into a print of
+the place you are in. Save places, compare two of them, or share the print as a picture.
+Location and Wi-Fi name stay off the picture unless you switch them on.
+
+<p align="center">
+  <img src="images/reading.png" width="24%" alt="Reading: circles light up one by one with their values">
+  <img src="images/compare.png" width="24%" alt="Compare: prints of two places and their differences">
+</p>
+
 ## Eight functions
 
 | | Reads | Reach | What it is for |
@@ -56,7 +67,8 @@ pick a city instead in its settings.
 Phone sensors are not laboratory instruments. Bel can be calibrated against a known meter, and
 Bluetooth distances are estimates.
 
-The screenshots were taken on an Android emulator placed in London, so some sensor values are
+The screenshots were taken on an Android emulator placed in London (the comparison also
+uses a quiet spot elsewhere), so some sensor values are
 the emulator's own. The aircraft are real; the photo of the selected one is left out.
 Map data © OpenStreetMap contributors.
 
