@@ -1,17 +1,74 @@
-# Nearfar releases
+<p align="center"><img src="images/icon.svg" width="112" alt="Nearfar icon"></p>
+<h1 align="center">Nearfar</h1>
+<p align="center">Everything around your phone, from the ground under your feet to satellites in orbit.</p>
+<p align="center"><a href="https://github.com/divanguz-alt/nearfar-releases/releases/latest"><b>Download the latest APK</b></a><br>Android 8.0 or newer, 64-bit ARM</p>
 
-Nearfar is an Android app that reads everything around your phone, from the ground under
-your feet to satellites in orbit: vibration, magnetic field, sound, Bluetooth, Wi-Fi,
-mobile network, aircraft and satellites.
+<p align="center">
+  <img src="images/home.png" width="24%" alt="Home screen: eight circles around a white dot, from Moho to Zenit">
+  <img src="images/squawk.png" width="24%" alt="Squawk: aircraft within 50 km of London">
+  <img src="images/zenit.png" width="24%" alt="Zenit: globe with the current position">
+  <img src="images/gauss.png" width="24%" alt="Gauss: magnetic field dial">
+</p>
 
-This repository holds the release APKs only. Download the latest from
-[Releases](https://github.com/divanguz-alt/nearfar-releases/releases/latest) and open it
-on the phone (Android 8.0+, 64-bit ARM). Every release is signed with the same key, and the
-app offers each new release itself.
+You are the white dot. Each circle around it is one function, and the farther out it is, the
+farther away the things it listens to.
 
-Signing certificate SHA-256:
+## Eight functions
+
+| | Reads | Reach | What it is for |
+|---|---|---|---|
+| **Moho** | Vibration | under your feet | Shaking and its rhythm, recording to CSV, recent earthquakes |
+| **Gauss** | Magnetic field | 10 cm | Field strength, metal finder with a mark where the sensor sits, compass |
+| **Bel** | Sound level | the room | Loudness in dB(A) or dB(C), spectrum, history |
+| **Harald** | Bluetooth | 10 m | Devices nearby and roughly how far, unknown tags |
+| **Beacon** | Wi-Fi | 30 m | Channels as a dial or a graph, networks, signal as you walk |
+| **Marconi** | Mobile network | 2 km | Signal, band and cells around you |
+| **Squawk** | Aircraft | 50 km | Live radar, airport board, logbook, point the phone at a plane |
+| **Zenit** | Satellites | 20 200 km | Globe, satellites in view, position and accuracy |
+
+<p align="center">
+  <img src="images/bel.png" width="24%" alt="Bel: sound level dial">
+  <img src="images/beacon.png" width="24%" alt="Beacon: Wi-Fi channel graph">
+  <img src="images/marconi.png" width="24%" alt="Marconi: mobile signal dial">
+</p>
+
+Functions you don't need can be hidden, and the home screen can show tiles instead of circles.
+
+## Install
+
+1. Download `nearfar-X.Y.Z.apk` from [Releases](https://github.com/divanguz-alt/nearfar-releases/releases/latest) on the phone and open it.
+2. Android asks once whether your browser may install apps. Allow it.
+3. Later versions are offered inside the app. You can also check in Settings.
+
+## Permissions
+
+Each one is asked for only when you open a function that needs it, and the rest work without it.
+
+- **Location**: Zenit, Squawk, Beacon and Marconi. Android ties Wi-Fi and cell lists to it.
+- **Microphone**: Bel. It measures loudness; no sound is recorded or saved.
+- **Nearby devices**: Harald.
+
+Squawk sends your position to its aircraft data source to get the traffic around you. You can
+pick a city instead in its settings.
+
+## Good to know
+
+Phone sensors are not laboratory instruments. Bel can be calibrated against a known meter, and
+Bluetooth distances are estimates.
+
+The screenshots were taken on an Android emulator placed in London, so some sensor values are
+the emulator's own. The aircraft are real; the photo of the selected one is left out.
+Map data © OpenStreetMap contributors.
+
+<details><summary>Check the signature</summary>
+
+Every release is signed with the same key and comes with a `.sha256` file. Certificate SHA-256:
+
 `54:85:D7:A8:D0:B3:58:09:4F:B3:B9:6F:A2:3C:24:5B:90:DC:03:C7:78:75:04:8D:B7:46:69:01:9A:74:8B:E5`
+</details>
 
-Nearfar is proprietary software, © 2026 divanguz-alt, all rights reserved (see `LICENSE`).
-Third-party components and their licences are listed in the app under Settings → Licences
-and attributions.
+## Licence
+
+Nearfar is proprietary software, © 2026 divanguz-alt, all rights reserved (see [LICENSE](LICENSE)).
+This repository holds the releases only. Third-party components are listed in the app under
+Settings → Licences and attributions.
