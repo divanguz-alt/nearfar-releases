@@ -4,9 +4,9 @@
 <p align="center"><a href="https://github.com/divanguz-alt/nearfar-releases/releases/latest"><b>Download the latest APK</b></a><br>Android 8.0 or newer, 64-bit ARM</p>
 
 <p align="center">
-  <img src="images/home.png" width="24%" alt="Home screen: eight circles around a white dot, from Moho to Zenit">
-  <img src="images/squawk.png" width="24%" alt="Squawk: aircraft within 50 km of London">
-  <img src="images/zenit.png" width="24%" alt="Zenit: globe with the current position">
+  <img src="images/home.png" width="24%" alt="Home screen: eight circles around a white dot, from Moho to Yuri">
+  <img src="images/amelia.png" width="24%" alt="Amelia: aircraft within 50 km of London">
+  <img src="images/yuri.png" width="24%" alt="Yuri: globe with the current position">
   <img src="images/gauss.png" width="24%" alt="Gauss: magnetic field dial">
 </p>
 
@@ -29,20 +29,23 @@ Location and Wi-Fi name stay off the picture unless you switch them on.
 
 ## Eight functions
 
+Each is named after a person: Andrija Mohorovičić, Carl Friedrich Gauss, Alexander Graham Bell,
+Harald Bluetooth, Hedy Lamarr, Guglielmo Marconi, Amelia Earhart and Yuri Gagarin.
+
 | | Reads | Reach | What it is for |
 |---|---|---|---|
 | **Moho** | Vibration | under your feet | Shaking and its rhythm, recording to CSV, recent earthquakes |
 | **Gauss** | Magnetic field | 10 cm | Field strength, metal finder with a mark where the sensor sits, compass |
 | **Bell** | Sound level | the room | Loudness in dB(A) or dB(C), spectrum, history |
 | **Harald** | Bluetooth | 10 m | Devices nearby and roughly how far, unknown tags |
-| **Beacon** | Wi-Fi | 30 m | Channels as a dial or a graph, networks, signal as you walk |
+| **Hedy** | Wi-Fi | 30 m | Channels as a dial or a graph, networks, signal as you walk |
 | **Marconi** | Mobile network | 2 km | Signal, band and cells around you |
-| **Squawk** | Aircraft | 50 km | Live radar, airport board, logbook, point the phone at a plane |
-| **Zenit** | Satellites | 20 200 km | Globe, satellites in view, position and accuracy |
+| **Amelia** | Aircraft | 50 km | Live radar, airport board, logbook, point the phone at a plane |
+| **Yuri** | Satellites | 20 200 km | Globe, satellites in view, position and accuracy |
 
 <p align="center">
   <img src="images/bell.png" width="24%" alt="Bell: sound level dial">
-  <img src="images/beacon.png" width="24%" alt="Beacon: Wi-Fi channel graph">
+  <img src="images/hedy.png" width="24%" alt="Hedy: Wi-Fi channel graph">
   <img src="images/marconi.png" width="24%" alt="Marconi: mobile signal dial">
 </p>
 
@@ -71,11 +74,11 @@ Functions you don't need can be hidden, and the home screen can show tiles inste
 
 Each one is asked for only when you open a function that needs it, and the rest work without it.
 
-- **Location**: Zenit, Squawk, Beacon and Marconi. Android ties Wi-Fi and cell lists to it.
+- **Location**: Yuri, Amelia, Hedy and Marconi. Android ties Wi-Fi and cell lists to it.
 - **Microphone**: Bell. It measures loudness; no sound is recorded or saved.
 - **Nearby devices**: Harald.
 
-Squawk sends your position to its aircraft data source to get the traffic around you. You can
+Amelia sends your position to its aircraft data source to get the traffic around you. You can
 pick a city instead in its settings.
 
 ## Good to know
@@ -85,7 +88,7 @@ Bluetooth distances are estimates.
 
 The screenshots were taken on an Android emulator placed in London (the comparison also
 uses a quiet spot elsewhere), so some sensor values are
-the emulator's own. The aircraft are real; an alert about one of them is left out.
+the emulator's own. The aircraft are real; the photo of the selected one is left out.
 Map data © OpenStreetMap contributors.
 
 <details><summary>Check the signature</summary>
