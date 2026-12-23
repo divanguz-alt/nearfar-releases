@@ -33,7 +33,7 @@ Location and Wi-Fi name stay off the picture unless you switch them on.
 |---|---|---|---|
 | **Moho** | Vibration | under your feet | Shaking and its rhythm, recording to CSV, recent earthquakes |
 | **Gauss** | Magnetic field | 10 cm | Field strength, metal finder with a mark where the sensor sits, compass |
-| **Bel** | Sound level | the room | Loudness in dB(A) or dB(C), spectrum, history |
+| **Bell** | Sound level | the room | Loudness in dB(A) or dB(C), spectrum, history |
 | **Harald** | Bluetooth | 10 m | Devices nearby and roughly how far, unknown tags |
 | **Beacon** | Wi-Fi | 30 m | Channels as a dial or a graph, networks, signal as you walk |
 | **Marconi** | Mobile network | 2 km | Signal, band and cells around you |
@@ -41,10 +41,23 @@ Location and Wi-Fi name stay off the picture unless you switch them on.
 | **Zenit** | Satellites | 20 200 km | Globe, satellites in view, position and accuracy |
 
 <p align="center">
-  <img src="images/bel.png" width="24%" alt="Bel: sound level dial">
+  <img src="images/bell.png" width="24%" alt="Bell: sound level dial">
   <img src="images/beacon.png" width="24%" alt="Beacon: Wi-Fi channel graph">
   <img src="images/marconi.png" width="24%" alt="Marconi: mobile signal dial">
 </p>
+
+## Three looks
+
+Settings has a picture of each. The choice changes all eight functions at once.
+
+<p align="center">
+  <img src="images/look-lines.png" width="24%" alt="Lines: large numbers and thin lines">
+  <img src="images/look-arcs.png" width="24%" alt="Arcs: data on the rings of the start screen">
+  <img src="images/look-rulers.png" width="24%" alt="Rulers: numbers on their own scales">
+</p>
+
+**Lines** has large numbers and thin lines, **Arcs** puts the data on the rings of the start
+screen, and **Rulers** shows the main numbers on scales.
 
 Functions you don't need can be hidden, and the home screen can show tiles instead of circles.
 
@@ -59,7 +72,7 @@ Functions you don't need can be hidden, and the home screen can show tiles inste
 Each one is asked for only when you open a function that needs it, and the rest work without it.
 
 - **Location**: Zenit, Squawk, Beacon and Marconi. Android ties Wi-Fi and cell lists to it.
-- **Microphone**: Bel. It measures loudness; no sound is recorded or saved.
+- **Microphone**: Bell. It measures loudness; no sound is recorded or saved.
 - **Nearby devices**: Harald.
 
 Squawk sends your position to its aircraft data source to get the traffic around you. You can
@@ -67,12 +80,12 @@ pick a city instead in its settings.
 
 ## Good to know
 
-Phone sensors are not laboratory instruments. Bel can be calibrated against a known meter, and
+Phone sensors are not laboratory instruments. Bell can be calibrated against a known meter, and
 Bluetooth distances are estimates.
 
 The screenshots were taken on an Android emulator placed in London (the comparison also
 uses a quiet spot elsewhere), so some sensor values are
-the emulator's own. The aircraft are real; the photo of the selected one is left out.
+the emulator's own. The aircraft are real; an alert about one of them is left out.
 Map data © OpenStreetMap contributors.
 
 <details><summary>Check the signature</summary>
