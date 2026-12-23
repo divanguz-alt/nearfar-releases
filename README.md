@@ -16,11 +16,14 @@ farther away the things it listens to.
 ## Tap the white dot
 
 It reads all eight functions at once, from the ground to orbit, and turns them into a print of
-the place you are in. Save places, compare two of them, or share the print as a picture.
+the place you are in. Each ring has its own hand: one arrow is one aircraft, one dot is one
+Bluetooth device, filled outer dots are the satellites in use, and louder places have longer
+strokes. Save places, compare two of them, or share the print as a picture.
 Location and Wi-Fi name stay off the picture unless you switch them on.
 
 <p align="center">
   <img src="images/reading.png" width="24%" alt="Reading: circles light up one by one with their values">
+  <img src="images/print.png" width="24%" alt="Print of a place with eight rings and the values below it">
   <img src="images/compare.png" width="24%" alt="Compare: prints of two places and their differences">
 </p>
 
