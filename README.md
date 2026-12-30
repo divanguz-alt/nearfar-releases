@@ -38,7 +38,7 @@ Harald Bluetooth, Hedy Lamarr, Guglielmo Marconi, Amelia Earhart and Yuri Gagari
 | **Gauss** | Magnetic field | 10 cm | Field strength, metal finder with a mark where the sensor sits, compass |
 | **Bell** | Sound level | the room | Loudness in dB(A) or dB(C), spectrum, history |
 | **Harald** | Bluetooth | 10 m | Devices nearby and roughly how far, unknown tags |
-| **Hedy** | Wi-Fi | 30 m | Channels as a dial or a graph, networks, signal as you walk |
+| **Hedy** | Wi-Fi | 30 m | Channels as a dial or a graph, networks, signal as you walk, devices on your network |
 | **Marconi** | Mobile network | 2 km | Signal, band and cells around you |
 | **Amelia** | Aircraft | 50 km | Live radar, airport board, logbook, point the phone at a plane |
 | **Yuri** | Satellites | 20 200 km | Globe, satellites in view, position and accuracy |
@@ -77,6 +77,9 @@ Each one is asked for only when you open a function that needs it, and the rest 
 - **Location**: Yuri, Amelia, Hedy and Marconi. Android ties Wi-Fi and cell lists to it.
 - **Microphone**: Bell. It measures loudness; no sound is recorded or saved.
 - **Nearby devices**: Harald.
+- **Local network**: the device list in Hedy, on Android 17 and later.
+
+Hedy looks for devices on your Wi-Fi only when you press the button, and the list stays on the phone.
 
 Amelia sends your position to its aircraft data source to get the traffic around you. You can
 pick a city instead in its settings.
